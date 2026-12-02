@@ -1,0 +1,49 @@
+course_id,course_name,category,level,instructor,schedule,room,capacity,fee,status
+C001,Python Programming,Programming,Beginner,Nodira Ashurova,Mon/Fri 18:00,R203,30,180.00,Full
+C002,Python Programming,Programming,Intermediate,Daniel Moon,Tue/Thu 11:00,R101,30,210.00,Open
+C003,Python Programming,Programming,Advanced,Sanjar Qodirov,Tue/Sat 16:00,R102,30,260.00,Open
+C004,Web Development,Programming,Beginner,Yerin Baek,Tue/Sat 18:00,R101,32,200.00,Open
+C005,Web Development,Programming,Intermediate,Nodira Ashurova,Tue/Thu 19:30,Lab B,32,240.00,Open
+C006,Java Programming,Programming,Beginner,Daniel Moon,Tue/Thu 11:00,R201,24,190.00,Full
+C007,Java Programming,Programming,Intermediate,Sanjar Qodirov,Mon/Wed 11:00,Studio,36,230.00,Open
+C008,C Programming,Programming,Beginner,Yerin Baek,Mon/Wed 19:30,Lab A,24,170.00,Open
+C009,Algorithms,Programming,Intermediate,Nodira Ashurova,Wed/Fri 11:00,R201,32,220.00,Open
+C010,Mobile App Development,Programming,Advanced,Daniel Moon,Mon/Wed 14:00,R201,32,290.00,Open
+C011,Korean Language,Languages,Beginner,James Whitfield,Wed/Fri 14:00,R101,28,130.00,Open
+C012,Korean Language,Languages,Intermediate,Park Hyejin,Thu/Sat 09:00,Lab A,24,150.00,Full
+C013,Korean Language,Languages,Advanced,Laura Bennett,Mon/Fri 16:00,R103,24,170.00,Open
+C014,General English,Languages,Beginner,Oh Seungmin,Tue/Thu 16:00,R102,36,130.00,Open
+C015,General English,Languages,Intermediate,Dilshod Umarov,Mon/Wed 09:00,R201,28,145.00,Open
+C016,Business English,Languages,Intermediate,James Whitfield,Wed/Fri 09:00,R102,28,160.00,Open
+C017,Academic Writing,Languages,Advanced,Park Hyejin,Tue/Sat 09:00,Studio,24,165.00,Open
+C018,Chinese Language,Languages,Beginner,Laura Bennett,Tue/Sat 16:00,Studio,28,140.00,Open
+C019,Japanese Language,Languages,Beginner,Oh Seungmin,Mon/Fri 09:00,Lab A,28,140.00,Open
+C020,Speaking Club,Languages,Intermediate,Dilshod Umarov,Thu/Sat 09:00,R103,28,90.00,Full
+C021,IELTS Preparation,Exam Prep,Intermediate,Grace Holloway,Tue/Sat 19:30,R101,24,220.00,Open
+C022,IELTS Preparation,Exam Prep,Advanced,Kwon Taeyang,Wed/Fri 18:00,R103,30,250.00,Full
+C023,TOPIK Preparation,Exam Prep,Beginner,Michael Reyes,Thu/Sat 18:00,R101,24,160.00,Full
+C024,TOPIK Preparation,Exam Prep,Intermediate,Grace Holloway,Thu/Sat 16:00,R201,28,180.00,Full
+C025,TOPIK Preparation,Exam Prep,Advanced,Kwon Taeyang,Tue/Sat 18:00,R101,30,200.00,Open
+C026,TOEIC Preparation,Exam Prep,Intermediate,Michael Reyes,Thu/Sat 18:00,R102,30,190.00,Open
+C027,SAT Math,Exam Prep,Advanced,Grace Holloway,Mon/Wed 18:00,R203,32,240.00,Open
+C028,University Entrance Math,Exam Prep,Intermediate,Kwon Taeyang,Tue/Thu 16:00,R201,36,210.00,Open
+C029,Data Analysis with pandas,Data and AI,Intermediate,Farrukh Salimov,Thu/Sat 09:00,Lab A,36,230.00,Open
+C030,SQL and Databases,Data and AI,Beginner,Ryu Dahye,Wed/Fri 09:00,Lab A,24,180.00,Open
+C031,Statistics,Data and AI,Beginner,Anita Kovacs,Tue/Thu 11:00,Lab B,30,170.00,Open
+C032,Machine Learning,Data and AI,Advanced,Farrukh Salimov,Wed/Fri 09:00,R202,30,320.00,Open
+C033,Data Visualization,Data and AI,Intermediate,Ryu Dahye,Mon/Wed 18:00,R101,24,200.00,Full
+C034,Excel for Analysts,Data and AI,Beginner,Anita Kovacs,Mon/Fri 18:00,Lab A,32,120.00,Full
+C035,Digital Marketing,Business,Beginner,Bobur Hamidov,Wed/Fri 19:30,R201,36,170.00,Open
+C036,Accounting Basics,Business,Beginner,Nam Jiyoung,Thu/Sat 09:00,Lab A,28,160.00,Open
+C037,Project Management,Business,Intermediate,Peter Lindqvist,Mon/Wed 16:00,Studio,30,210.00,Open
+C038,Entrepreneurship,Business,Beginner,Bobur Hamidov,Tue/Sat 14:00,R103,30,150.00,Open
+C039,Financial Literacy,Business,Beginner,Nam Jiyoung,Tue/Thu 19:30,R202,24,110.00,Open
+C040,Office Productivity,Business,Beginner,Peter Lindqvist,Mon/Wed 11:00,R202,28,100.00,Open
+C041,Graphic Design,Design,Beginner,Moon Chaerin,Mon/Wed 18:00,R103,24,180.00,Open
+C042,Graphic Design,Design,Intermediate,Kamila Yuldasheva,Mon/Wed 09:00,Lab B,28,220.00,Full
+C043,UI and UX Design,Design,Intermediate,Moon Chaerin,Mon/Fri 14:00,R101,30,240.00,Open
+C044,Video Editing,Design,Beginner,Kamila Yuldasheva,Wed/Fri 11:00,Lab B,36,170.00,Open
+C045,3D Modelling,Design,Intermediate,Moon Chaerin,Wed/Fri 11:00,R102,36,250.00,Open
+C046,Photography,Design,Beginner,Kamila Yuldasheva,Wed/Fri 19:30,R102,24,130.00,Open
+C047,Game Development,Programming,Intermediate,Sanjar Qodirov,Mon/Fri 16:00,R103,36,250.00,Open
+C048,Pronunciation Workshop,Languages,Beginner,James Whitfield,Mon/Fri 18:00,R103,30,85.00,Open
